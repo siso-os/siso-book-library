@@ -160,3 +160,9 @@ the body is page images. The same book's Internet Archive OCR sidecar yielded
 The [SISO Foundry](https://github.com/sisodias) books domain — the fifth
 instance of one four-layer loop: scrape the content, scrape the people who made
 it, watch them over time, then research over the result.
+
+<!-- siso-os:ask -->
+---
+
+Want this set up for your business? [Talk to us](https://www.sisolabs.space/book-demo/?for=software&from=siso-book-library)
+<!-- /siso-os:ask -->
