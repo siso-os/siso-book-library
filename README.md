@@ -25,6 +25,23 @@ lives in Git; the payload is large and ships as release assets.
 **79,071 works · 36,456 people · 184,624 subject edges · 82,405 Library of
 Congress classifications · 167,585 topic edges**
 
+<!-- siso-bigger:start siso-book-library. Written by bigger.py from bigger.json in SISO's platform repo. Edit it there, not here. -->
+## The bigger picture
+
+<a href="https://www.sisolabs.space/ecosystem/zoom/#siso-book-library"><picture><source media="(max-width: 600px)" srcset="https://www.sisolabs.space/ecosystem/zoom/siso-book-library-phone.svg"><img src="https://www.sisolabs.space/ecosystem/zoom/siso-book-library.svg" width="820" alt="A slow zoom out from Book Library, to the part of SISO it belongs to, to all seven parts, to every kind of business."></picture></a>
+
+Agents are going to run a lot of the world's businesses. They'll need software that's right, tools they can trust, and somewhere to look things up. We build those parts, in the open where we can, and each one makes the others better. The aim: any business says how it works, and gets a system of its own.
+
+| | Book Library |
+|---|---|
+| **Where it fits** | One of two tools in the Great Library, which finds what already exists. |
+| **Today** | 79,071 free-to-read books you can ask about: who wrote them, when they lived, and what each one is about. |
+| **At 100 times the size** | Every book that's free to read, in every language, down to the page that answers the question. |
+| **The impossible job** | An agent that has read everything people ever wrote down, before it answers you. |
+
+The last two rows are where we're heading, not what it does yet. [See how all the parts fit together](https://www.sisolabs.space/ecosystem/).
+<!-- siso-bigger:end -->
+
 ## What this is
 
 Not a mirror. The value is the index: who wrote what, when they lived, what it
