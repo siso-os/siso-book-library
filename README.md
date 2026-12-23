@@ -50,15 +50,21 @@ docs/      design notes
 ## Getting the data
 
 ```bash
-gh release download index-v1 -R sisodias/siso-book-library
+git clone https://github.com/siso-os/siso-book-library.git
+cd siso-book-library
+curl -LO https://github.com/siso-os/siso-book-library/releases/download/index-v1/books.sqlite.gz
+curl -LO https://github.com/siso-os/siso-book-library/releases/download/index-v1/people_books.sqlite.gz
 gunzip books.sqlite.gz people_books.sqlite.gz
 ```
 
 Or rebuild from source in about a minute:
 
 ```bash
+git clone https://github.com/siso-os/siso-book-library.git
+cd siso-book-library
 curl -O https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv
-python3 scripts/build_books_module.py --csv pg_catalog.csv --db books.sqlite
+python3 scripts/build_books_module.py --csv pg_catalog.csv --db books.sqlite \
+  --retrieved-at "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 python3 scripts/build_people_graph.py --books books.sqlite --db people.sqlite
 ```
 
@@ -78,7 +84,7 @@ with `locator.sqlite` mapping every gid to `(asset, offset, length, sha256)`.
 ```bash
 # one book out of a 1.77GB asset, without downloading the asset
 curl -r "$OFFSET-$((OFFSET+LENGTH-1))" \
-  -L https://github.com/sisodias/siso-book-library/releases/download/payload-v1/gutenberg-001.tar \
+  -L https://github.com/siso-os/siso-book-library/releases/download/payload-v1/gutenberg-001.tar \
   | gunzip
 ```
 
